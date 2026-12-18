@@ -144,6 +144,15 @@ After running `npm run seed`, use these credentials to log in:
 | `PATCH` | `/api/handovers/:id/items/:itemId` | Toggle checklist item completion |
 
 ---
+---
+
+## 🌐 Live Demo
+
+- **Frontend (Vercel):** [https://busfactor-zero-vault.vercel.app](https://busfactor-zero-vault.vercel.app)
+- **Backend API (Render):** [https://busfactor-zero-vault.onrender.com](https://busfactor-zero-vault.onrender.com)
+
+> **Demo Login:** `sanika@busfactor.dev` / `password123`  
+> *(Note: The Render free-tier backend may take 20–30 seconds to wake up on the first request.)*
 
 ## 👩‍💻 Author
 **Sanika Gundakar**  
