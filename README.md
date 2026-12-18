@@ -75,3 +75,76 @@ busfactor-zero-vault/
 │   │   └── index.css    # Tailwind CSS import
 │   └── vite.config.js   # Vite proxy (/api -> localhost:5000)
 └── README.md
+
+---
+
+## 🚀 Local Setup Instructions
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/sanikagundakar9-alt/busfactor-zero-vault.git](https://github.com/sanikagundakar9-alt/busfactor-zero-vault.git)
+cd busfactor-zero-vault
+```
+
+### 2. Backend Setup
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside `backend/`:
+```env
+PORT=5000
+MONGO_URI=your_mongodb_atlas_connection_string
+JWT_SECRET=your_super_secret_jwt_key
+```
+
+Seed the database with demo data:
+```bash
+npm run seed
+```
+
+Start the backend server:
+```bash
+npm run dev
+```
+*(Runs on `http://localhost:5000`)*
+
+### 3. Frontend Setup
+Open a new terminal:
+```bash
+cd frontend
+npm install
+npm run dev
+```
+*(Runs on `http://localhost:5173`)*
+
+---
+
+## 🔑 Demo Login Credentials
+
+After running `npm run seed`, use these credentials to log in:
+- **Email:** `sanika@busfactor.dev`
+- **Password:** `password123`
+
+---
+
+## 🔗 Main API Endpoints
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `POST` | `/api/auth/login` | Authenticate user & get JWT |
+| `GET` | `/api/auth/users` | Get all team developers |
+| `GET` | `/api/analytics/dashboard` | Fetch bus factor metrics & stats |
+| `GET` | `/api/analytics/simulate-exit/:userId` | Run developer exit simulation |
+| `GET` | `/api/modules` | List all modules sorted by risk |
+| `GET / POST` | `/api/knowledge` | Search or create runbooks/danger zones |
+| `GET` | `/api/handovers` | List all handover checklists |
+| `POST` | `/api/handovers/generate` | Auto-generate a handover plan |
+| `PATCH` | `/api/handovers/:id/items/:itemId` | Toggle checklist item completion |
+
+---
+
+## 👩‍💻 Author
+**Sanika Gundakar**  
+Built for the **Frigga Cloud Labs** Software Developer Intern Assessment.
