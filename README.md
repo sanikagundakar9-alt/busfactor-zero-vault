@@ -7,14 +7,18 @@
 ## 📸 Screenshots
 
 ### 1. Risk Overview Dashboard
+<img width="1889" height="956" alt="image" src="https://github.com/user-attachments/assets/2df4fadc-eb1b-44cf-acc5-f0720c2d9c88" />
 
 
 ### 2. Developer Exit Simulator
+<img width="1901" height="953" alt="image" src="https://github.com/user-attachments/assets/8b0b13dd-ec44-495d-9e20-0851cd00c7e5" />
 
 
 ### 3. Knowledge Vault & Danger Zones
+<img width="1889" height="963" alt="image" src="https://github.com/user-attachments/assets/d95e82a5-3f76-4b7e-aebf-baa730a25f4a" />
 
 ### 4. Handover Checklists
+<img width="1906" height="952" alt="image" src="https://github.com/user-attachments/assets/b94b7adf-0f2c-4635-b711-2d1e03a6fdf8" />
 
 ---
 
