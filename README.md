@@ -7,16 +7,14 @@
 ## 📸 Screenshots
 
 ### 1. Risk Overview Dashboard
-![Dashboard](./screenshots/dashboard.jpg)
+
 
 ### 2. Developer Exit Simulator
-![Exit Simulator](./screenshots/exit-simulator.jpg)
+
 
 ### 3. Knowledge Vault & Danger Zones
-![Knowledge Vault](./screenshots/knowledge-vault.jpg)
 
 ### 4. Handover Checklists
-![Handover Checklists](./screenshots/handovers.png)
 
 ---
 
